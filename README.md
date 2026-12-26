@@ -1,18 +1,18 @@
 <!--START_SECTION:waka-->
 
 ```markdown
-Total Time: 11,384 hrs 32 mins
+Total Time: 11,993 hrs 40 mins
 
-PHP                        4,080 hrs 33 mins     >>>>>>>>>----------------   34.69 %
-JavaScript                 2,286 hrs 47 mins     >>>>>--------------------   19.44 %
-TypeScript                 1,188 hrs 16 mins     >>>----------------------   10.10 %
-Blade Template             1,115 hrs 9 mins      >>-----------------------   09.48 %
-Markdown                   816 hrs 8 mins        >>-----------------------   06.94 %
-Other                      377 hrs 38 mins       >------------------------   03.21 %
-HTML                       276 hrs 12 mins       >------------------------   02.35 %
-JSON                       270 hrs 20 mins       >------------------------   02.30 %
-SCSS                       212 hrs 2 mins        -------------------------   01.80 %
-Solidity                   203 hrs 57 mins       -------------------------   01.73 %
+PHP                        4,295 hrs 19 mins     >>>>>>>>>----------------   34.45 %
+JavaScript                 2,301 hrs 21 mins     >>>>>--------------------   18.46 %
+TypeScript                 1,247 hrs 35 mins     >>>----------------------   10.01 %
+Blade Template             1,115 hrs 45 mins     >>-----------------------   08.95 %
+Markdown                   997 hrs 33 mins       >>-----------------------   08.00 %
+Other                      473 hrs 31 mins       >------------------------   03.80 %
+HTML                       285 hrs 50 mins       >------------------------   02.29 %
+JSON                       278 hrs 8 mins        >------------------------   02.23 %
+SCSS                       212 hrs 2 mins        -------------------------   01.70 %
+Solidity                   203 hrs 57 mins       -------------------------   01.64 %
 ```
 
 <!--END_SECTION:waka-->
